@@ -1,3 +1,7 @@
+# v2.0.5-beta.1
+
+    * Update to Geode v6.1.0
+
 # v2.0.5
 
     * Changed method
