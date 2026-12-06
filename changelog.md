@@ -1,4 +1,4 @@
-# v2.0.5-beta.2
+# v2.0.6-beta.2
 
     * Remove platform specific code because bindigs are back
     * Make logo better
