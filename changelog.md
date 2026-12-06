@@ -1,8 +1,7 @@
-# v2.0.6
+# v2.0.5-beta.2
 
     * Remove platform specific code because bindigs are back
     * Make logo better
-    * Fully transfer ownership to fianchettoing
 
 # v2.0.5-beta.1
 
