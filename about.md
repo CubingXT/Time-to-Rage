@@ -15,17 +15,15 @@ You can also change the sound effect that plays when the mod runs in the mod's s
 
 Official site [here](https://sites.google.com/view/time-to-rage/).
 
-GitHub repository [here](https://github.com/fianchettoing/Time-to-Rage/).
+GitHub repository [here](https://github.com/CubingXT/Time-to-Rage/).
 
-Bug report on GitHub [here](https://github.com/fianchettoing/Time-to-Rage/issues).
+Bug report on GitHub [here](https://github.com/CubingXT/Time-to-Rage/issues/new).
 
 Bug report on google form [here](https://forms.gle/hFmSsj8aSM5gRbKY7).
 
 ## Credits
 
 CubingXT: I made this mod.
-
-fianchettoing: I now maintain this mod
 
 cvolton: Thank you to cvolton for making Editor Level ID API. I could not have made this mod without it.
 
@@ -34,3 +32,7 @@ Negative_Culture8383: I couldn't think of an idea for a mod, so naturally, as we
 My friends and family: Thank you guys for being so supportive of my work, I really appretiate it.
 
 The Geode Team: Thank you guys for giving us modders this awesome oppurtunity to make mods and share them with the world. You guys are just college students coding as a hobby, so it really means a lot to us that you put all of this time and effort into it.
+
+## The code
+
+I wanted other people to be able to look at my code and know exactly what everything is and exactly what everything does. My spaghetti code isn't exactly easy to read, so I made an absolute ton of comments all throughout the code. Hopefully, if someone wanted to look at my code to see how I did something, it will be a lot easier for them.
