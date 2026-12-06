@@ -13,17 +13,6 @@ bool checkBools(PlayLayer* playLayer) {
     return result;
 }
 
-// Resumes all audio across platforms
-void resumeAudio(FMODAudioEngine* engine) {
-    #ifndef GEODE_IS_IOS
-        engine->resumeAllAudio();
-    #else
-        if (engine->m_globalChannel) engine->m_globalChannel->setPaused(false);
-        if(engine->m_reverbChannel) engine->m_reverbChannel->setPaused(false);
-        engine->m_globalChannelPaused = false;
-    #endif
-}
-
 // Play the rage sounds
 void playSound(PlayLayer* playLayer, std::string(pathSt), FMODAudioEngine* engine) {
     WeakRef<PlayLayer> weakPlayLayer = playLayer;
@@ -31,6 +20,7 @@ void playSound(PlayLayer* playLayer, std::string(pathSt), FMODAudioEngine* engin
         if (Ref<PlayLayer> layer = weakPlayLayer.lock()) {
             engine->playEffect(pathSt);
             layer->pauseGame(false);
+            engine->resumeAllAudio();
         }
     });
 }
