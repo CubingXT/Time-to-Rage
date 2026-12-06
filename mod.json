@@ -6,7 +6,7 @@
 		"android": "2.2091",
 		"mac": "2.2091"
 	},
-	"id": "cubingxt.gd-time-to-rage",
+	"id": "fianchettoing.time-to-rage",
 	"name": "Time to Rage",
 	"version": "v2.0.6-beta.1",
 	"developer": "fianchettoing",
@@ -18,12 +18,12 @@
 		"joke"
 	],
 	"links": {
-		"source": "https://github.com/CubingXT/Time-to-Rage/",
+		"source": "https://github.com/fianchettoing/Time-to-Rage/",
 		"homepage": "https://sites.google.com/view/time-to-rage/"
 	},
 	"issues": {
 		"info": "Bug report on Github Issues",
-		"url": "https://github.com/CubingXT/Time-to-Rage/issues"
+		"url": "https://github.com/fianchettoing/Time-to-Rage/issues"
 	},
 	"dependencies": {
 		"geode.node-ids": {
