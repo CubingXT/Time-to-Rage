@@ -15,15 +15,17 @@ You can also change the sound effect that plays when the mod runs in the mod's s
 
 Official site [here](https://sites.google.com/view/time-to-rage/).
 
-GitHub repository [here](https://github.com/CubingXT/Time-to-Rage/).
+GitHub repository [here](https://github.com/fianchettoing/Time-to-Rage/).
 
-Bug report on GitHub [here](https://github.com/CubingXT/Time-to-Rage/issues).
+Bug report on GitHub [here](https://github.com/fianchettoing/Time-to-Rage/issues).
 
 Bug report on google form [here](https://forms.gle/hFmSsj8aSM5gRbKY7).
 
 ## Credits
 
 CubingXT: I made this mod.
+
+fianchettoing: I now maintain this mod
 
 cvolton: Thank you to cvolton for making Editor Level ID API. I could not have made this mod without it.
 
